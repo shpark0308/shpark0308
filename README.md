@@ -2,7 +2,7 @@
 
 ### Introduce
 
-- 🎓 고려대학교 CASL Lab, Graduate Researcher, 모바일 LLM 추론 및 열에 따른 성능 분석 (2026.08 ~ 현재)
+- 🎓 [고려대학교 CASL Lab](https://casl.korea.ac.kr/), Graduate Researcher, 모바일 LLM 추론 및 열에 따른 성능 분석 (2026.08 ~ 현재)
 - 💼 SK planet, Software Engineer, 클라우드 스트리밍 백엔드 개발 및 운영 (2022.03 ~ 2026.04)
 - 💻 동국대학교 WISE 캠퍼스 데이터 분석 랩실, AI 전문가 겸임 (2022.06 ~ 2022.11, 2023.05 ~ 2024.02)
 - 💾 [Computer Security Laboratory](http://whistle.sookmyung.ac.kr/), Undergraduate Research Intern (2021.07 ~ 2022.06)
@@ -14,12 +14,11 @@
 - 🎓 B.S., Sookmyung Women's University, Software (2018.02 ~ 2022.08)
 
 ### Research Experience
-- ◼ AAAI 2023<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Posture Prediction with Consideration Bi-directional Rellevance of Audio-visual Data ( 22.09.17 )
-- ◼ ICCE 2022<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Visualization of Blockchain with Prediction for Anomaly Detection ( 22.10.01 )
-- ◼ ICEIC 2022 Research Paper<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Efficient and Secure Genome Data Management Model using Blockchain and Partial Encryption](https://iceic.org/2022/download/ICEIC_2022_Program_Book.pdf) ( 21.11.25 )
+
+- ◼ BIGDAS 2022<br/>
+  Posture Prediction using Bidirectional Relevance of Audio-Visual Data
+- ◼ ICEIC 2022<br/>
+  [Efficient and Secure Genome Data Management Model using Blockchain and Partial Encryption](https://iceic.org/2022/download/ICEIC_2022_Program_Book.pdf#page=52)
 
 ### Leadership and Activities
 - 🏤 북한 이탈 청소년 대안학교 사회봉사자 - 여명학교
